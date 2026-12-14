@@ -20,8 +20,6 @@ Most of our repositories are private. What you see here is what we can share.
 
 <img src="https://raw.githubusercontent.com/VolticDevelopment/.github/main/profile/assets/section_contact.png" alt="Get in touch" width="100%">
 
-| | |
-|---|---|
-| Store | [store.voltic.dev](https://store.voltic.dev) |
-| Discord | [voltic.dev/discord](https://voltic.dev/discord) |
-| Email | [info@voltic.dev](mailto:info@voltic.dev) |
+**Store** · [store.voltic.dev](https://store.voltic.dev)<br>
+**Discord** · [voltic.dev/discord](https://voltic.dev/discord)<br>
+**Email** · [info@voltic.dev](mailto:info@voltic.dev)
