@@ -23,4 +23,4 @@ More resources are on the way. Follow the store or join the Discord to hear abou
 
 ### Contact
 
-[Store](https://store.voltic.dev) · [Docs](https://docs.voltic.dev) · [Discord](https://voltic.dev/discord) · [info@voltic.dev](mailto:info@voltic.dev)
+[Store](https://store.voltic.dev) · [Docs](https://docs.voltic.dev) · [Discord](https://voltic.dev/discord) · [unai@voltic.dev](mailto:unai@voltic.dev)
