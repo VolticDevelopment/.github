@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/VolticDevelopment/.github/main/profile/assets/header.png" alt="Voltic Development: software for game servers and the web" width="100%">
+<img src="https://raw.githubusercontent.com/VolticDevelopment/.github/main/profile/assets/header.png" alt="Voltic Development: software engineering for games and the web" width="100%">
 
 Voltic Development is a software company. We design, build and maintain our own products and the platforms around them, from game servers to web applications and the infrastructure they run on. Most of our work lives in private repositories.
 
@@ -23,4 +23,4 @@ More resources are on the way. Follow the store or join the Discord to hear abou
 
 ### Contact
 
-[Website](https://voltic.dev) · [Store](https://store.voltic.dev) · [Docs](https://docs.voltic.dev) · [Discord](https://voltic.dev/discord) · [info@voltic.dev](mailto:info@voltic.dev)
+[Store](https://store.voltic.dev) · [Docs](https://docs.voltic.dev) · [Discord](https://voltic.dev/discord) · [info@voltic.dev](mailto:info@voltic.dev)
