@@ -1,14 +1,14 @@
 <img src="https://raw.githubusercontent.com/VolticDevelopment/.github/main/profile/assets/header.png" alt="Voltic Development: software for game servers and the web" width="100%">
 
-We are a small team of developers working on three fronts: roleplay servers on FiveM, Minecraft servers and the web platforms around them. Most of our work lives in private repositories; this page is the short version.
+Voltic Development is a software company. We design, build and maintain our own products and the platforms around them, from game servers to web applications and the infrastructure they run on. Most of our work lives in private repositories.
 
-### What we build
+### What we do
 
-| Area | What we make | Stack |
+| Area | What we build | Stack |
 |---|---|---|
-| **FiveM** | Gameplay resources and in-game interfaces for roleplay servers | Lua, Qbox, QBCore, ESX, NUI |
-| **Minecraft** | Game modes, server cores and plugins | Java |
-| **Web** | Stores, ticketing and admin panels | TypeScript, Laravel, Docker |
+| **Web applications** | Online stores, ticketing systems and admin panels | TypeScript, Next.js, Laravel |
+| **Game platforms** | Server-side systems and in-game interfaces for FiveM and Minecraft | Lua, Java, NUI |
+| **Infrastructure** | Containerised deployments, databases and release tooling | Docker, MariaDB, Linux |
 
 ### Products
 
@@ -23,4 +23,4 @@ More resources are on the way. Follow the store or join the Discord to hear abou
 
 ### Contact
 
-[Store](https://store.voltic.dev) · [Discord](https://voltic.dev/discord) · [info@voltic.dev](mailto:info@voltic.dev)
+[Website](https://voltic.dev) · [Store](https://store.voltic.dev) · [Docs](https://docs.voltic.dev) · [Discord](https://voltic.dev/discord) · [info@voltic.dev](mailto:info@voltic.dev)
