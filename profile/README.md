@@ -1,52 +1,27 @@
-# Voltic Studios Development Team
+<p align="center">
+  <img src="https://raw.githubusercontent.com/VolticDevelopment/.github/main/profile/assets/header.png" alt="Voltic Development: software for game servers and the web" width="100%">
+</p>
 
-Welcome to the Voltic Development Team's GitHub profile! 🚀
+Voltic is a small studio that builds **FiveM resources**, **Minecraft servers** and **web platforms**. We write everything in-house and keep maintaining it after release.
 
-## About Us
+Most of our repositories are private. What you see here is what we can share.
 
-At Voltic, we are a passionate and innovative development team dedicated to creating cutting-edge solutions that power the future. Our mission is to harness the latest technologies to build robust and scalable applications that meet the evolving needs of our clients.
+<br>
 
-## Meet the Team
+<img src="https://raw.githubusercontent.com/VolticDevelopment/.github/main/profile/assets/section_products.png" alt="Products" width="100%">
 
-### Team Leads
+<a href="https://store.voltic.dev">
+  <img src="https://raw.githubusercontent.com/VolticDevelopment/.github/main/profile/assets/product_inventory.png" alt="Voltic Inventory" width="100%">
+</a>
 
-- **Unai Medina**
-  - 🤵‍♂️ Role: **Leader**
-  - 👨‍💻 GitHub: **[@UnaiMedina](https://github.com/unaimedina)**
-  - 📧 Mail: [unai.medina@voltic.dev](mailto:unai.medina@voltic.dev)
+**Voltic Inventory**: a grid inventory where every item takes real space. Built for Qbox, QBCore and ESX, and a drop-in replacement for `ox_inventory`. [Available on our store](https://store.voltic.dev).
 
-- **Jordi X. Macho**
-  - 🤵‍♂️ Role: **Leader**
-  - 👨‍💻 GitHub: **[@HarpyLMAO](https://github.com/harpylmao)**
+<br>
 
-### Developers
+<img src="https://raw.githubusercontent.com/VolticDevelopment/.github/main/profile/assets/section_contact.png" alt="Get in touch" width="100%">
 
-- No developers at the moment
-
-## Projects
-
-Explore our exciting projects that showcase our skills and commitment to excellence.
-
-1. **Overworld Community**
-   - Description: **A new-era [FiveM] roleplay server.**
-   - Twitter: **[@OverworldCM](https://twitter.com/overworldcm)**
-   - Website: **[overworld.es](https://overworld.es)**
-2. **Volt Guard**
-   - Description: **Password manager with web support**
-   - Upcoming changes:
-       - 📱 Mobile app
-       - 🌐 Multilanguage support
-
-## Website
-
-Check out our official website [voltic.dev](https://voltic.dev) for more information about our team, projects, and latest updates.
-
-## Connect With Us
-
-Stay updated on our latest developments and connect with us on social media:
-
-- [Twitter](https://twitter.com/VolticStudiosCM)
-
-Feel free to reach out to us via email at [info@voltic.dev](mailto:info@voltic.dev) for inquiries and collaborations.
-
-Thank you for visiting the Voltic Development Team's GitHub profile. We look forward to shaping the future with you! ⚡️
+| | |
+|---|---|
+| Store | [store.voltic.dev](https://store.voltic.dev) |
+| Discord | [voltic.dev/discord](https://voltic.dev/discord) |
+| Email | [info@voltic.dev](mailto:info@voltic.dev) |
